@@ -27,6 +27,15 @@ none
 |----|----------|
 | Debian | bullseye |
 
+## Benchmark
+
+Mean time spent in the role during its CI tests, in a container. The second run has nothing to change.
+
+| Distribution | First run | Second run | Tests |
+|--------------|----------:|-----------:|------:|
+| debian11 | 341.0 s | 9.5 s | 1 |
+| **Mean** | **341.0 s** | **9.5 s** | 1 |
+
 ## Role variables
 
 See [variables](/defaults/main.yml) for the full list with raw defaults.
