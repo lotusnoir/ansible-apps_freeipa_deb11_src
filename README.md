@@ -15,7 +15,7 @@
 
 Installs the FreeIPA client packages on Debian 11, which has no freeipa-client package, from the .deb files bundled with the role.
 
-When one of `freeipa_client_pkgs` is missing, the role installs the dependencies from the Debian repositories, then the FreeIPA 4.9.7 packages bundled in `files/`. It does not enroll the host: see `ansible-apps_freeipa_client`, which also installs these packages.
+When one of `freeipa_client_pkgs` is missing, the role installs the dependencies from the Debian repositories, then the FreeIPA 4.9.8 packages bundled in `files/`. It does not enroll the host: see `ansible-apps_freeipa_client`, which also installs these packages.
 
 ## Requirements
 
